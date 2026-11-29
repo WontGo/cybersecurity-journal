@@ -10,8 +10,8 @@ notes: I spent a lot of time struggling with where to put what, mainly was confu
 
 ## Level 0 --> 1:
 C: open the file called `readme`  
-Spent a lot of time trying to figure out how to do this, ended up on `scp` which can transfer a copy of a file(s) to a local destination. 
-Next day found out that `cat` allows you to view the contents of a file within the terminal. 
+Spent a lot of time trying to figure out how to do this, ended up on `scp` which can transfer a copy of a file(s) to a local destination.   
+Next day found out that `cat` allows you to view the contents of a file within the terminal.   
 `cat readme`
 
 ## Level 1 --> 2:

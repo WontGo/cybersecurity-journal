@@ -1,4 +1,4 @@
-#These are my notes for OverTheWire's Bandit wargame, I will not include the passwords I've found just how I got to it. 
+# These are my notes for OverTheWire's Bandit wargame, I will not include the passwords I've found just how I got to it. 
 ###Keywords and their meanings: C means Challenge
 
 ##Level 0:
